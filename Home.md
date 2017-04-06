@@ -2,7 +2,7 @@ Welcome to the 2017-03-angular-workshop-mannheim wiki!
 
 
 * [missing.d.ts](missing.d.ts)
-*
+* [seamless-immutable.d.ts](seamless-immutable.d.ts)
 
 # CSS 1x1
 
