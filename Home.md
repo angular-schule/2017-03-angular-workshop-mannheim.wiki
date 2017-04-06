@@ -3,7 +3,7 @@ Welcome to the 2017-03-angular-workshop-mannheim wiki!
 
 # CSS 1x1
 
-# Class1 sei beliebig tief unter Class2
+## Class1 sei beliebig tief unter Class2
 ```css
 .class2 .class1 {
   border-color: green;
@@ -15,6 +15,21 @@ Welcome to the 2017-03-angular-workshop-mannheim wiki!
   <div>
     <div class="class1">
     </div>
+  </div>
+</div>
+```
+
+# Class1 sei ein direktes Kin von Class2
+
+```css
+.class2 > .class1 {
+  border-color: green;
+}
+```
+
+```html
+<div class="class2">
+  <div class="class1">
   </div>
 </div>
 ```
